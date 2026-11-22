@@ -6,6 +6,8 @@ Fuxi (伏羲) is a 32-bit pipelined RISC-V processor written in Chisel, it's syn
 
 ![datapath](img/datapath.svg)
 
+You can also check the [Fuxi SoC](https://github.com/MaxXSoft/Fuxi-SoC).
+
 ## Getting Started
 
 Fuxi currently targets Chisel 7.13.0 and Scala 2.13.18. JDK 17 and sbt are recommended for building it; running the unit tests also requires Verilator.
@@ -13,7 +15,7 @@ Fuxi currently targets Chisel 7.13.0 and Scala 2.13.18. JDK 17 and sbt are recom
 By issuing the following command lines, you can get generated verilog file in directory `verilog/build`:
 
 ```
-$ git clone https://github.com/MaxXSoft/Fuxi
+$ git clone https://github.com/MaxXSoft/Fuxi.git
 $ cd Fuxi
 $ make
 ```
